@@ -1,0 +1,21 @@
+spec/integrations/transactional_tests_spec.rb
+  s_43e8d904fa606e::t_96fa9759deb074 44,47,49
+spec/integrations/fixtures/rspec/transactional_fixture.rb
+  s_43e8d904fa606e::t_96538efcb310c4 71-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "bfec19bba42c506c8babda837b31e69369289d92",
+  "prompts": {},
+  "sessions": {
+    "s_43e8d904fa606e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e9c6e443-4691-442b-adb3-df7981817964",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "mhenrixon <mikael@mhenrixon.com>"
+    }
+  }
+}
