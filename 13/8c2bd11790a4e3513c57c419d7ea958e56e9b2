@@ -1,0 +1,19 @@
+spec/isolator/orm_adapters/active_record_spec.rb
+  s_43e8d904fa606e::t_1828bc1c03ea6e 240-336
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "138c2bd11790a4e3513c57c419d7ea958e56e9b2",
+  "prompts": {},
+  "sessions": {
+    "s_43e8d904fa606e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e9c6e443-4691-442b-adb3-df7981817964",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "mhenrixon <mikael@mhenrixon.com>"
+    }
+  }
+}
